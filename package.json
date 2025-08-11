@@ -1,0 +1,18 @@
+{
+  "name": "backend-udemy",
+  "version": "1.0.0",
+  "description": "fullstack backend API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "API"
+  ],
+  "author": "Seemab",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
